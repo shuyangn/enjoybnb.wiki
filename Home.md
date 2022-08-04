@@ -1,5 +1,5 @@
 * [MVP List](https://github.com/shuyangn/airbnb/wiki/MVP-List)
-* [Database Schema](www.google.com)
+* [Database Schema](https://github.com/shuyangn/airbnb/wiki/Database-Schema)
 * [Sample State](www.google.com)
 * [Frontend Route and Components](www.google.com)
 * [Backend Routes](www.google.com)
