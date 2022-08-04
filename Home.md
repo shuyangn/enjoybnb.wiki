@@ -1,4 +1,4 @@
-* [MVP List](www.google.com)
+* [MVP List](MVP List)
 * [Database Schema](www.google.com)
 * [Sample State](www.google.com)
 * [Frontend Route and Components](www.google.com)
