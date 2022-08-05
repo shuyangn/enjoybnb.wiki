@@ -1,4 +1,4 @@
-* [MVP List](https://github.com/shuyangn/airbnb/wiki/MVP-List)
+* [MVP List](MVP-List)
 * [Database Schema](https://github.com/shuyangn/airbnb/wiki/Database-Schema)
 * [Sample State](https://github.com/shuyangn/airbnb/wiki/Sample-State)
 * [Frontend Route and Components](https://github.com/shuyangn/airbnb/wiki/Frontend-Route-and-Components)
