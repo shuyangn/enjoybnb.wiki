@@ -49,7 +49,7 @@
 |       `id`      |    integer    |      not null, primary key     |
 |      `body`     |      text     |            not null            |
 |   `author_id`   |    integer    | not null, indexed, foreign_key |
-|    `spot_id`    |    integer    | not null, indexed, foreign_key |
+|    `room_id`    |    integer    | not null, indexed, foreign_key |
 |     `rating`    |    integer    |            not_null            |
 |   `created_at`  |    datetime   |            not null            |
 |   `updated_at`  |    datetime   |            not null            |
