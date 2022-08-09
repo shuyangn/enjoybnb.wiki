@@ -25,7 +25,7 @@
 |   `updated_at`  |    datetime   |            not null            |
 
 
-## **`spots`**
+## **`rooms`**
 | **column name** | **data type** |           **details**          |
 |:---------------:|:-------------:|:------------------------------:|
 |       `id`      |    integer    |      not null, primary key     |
