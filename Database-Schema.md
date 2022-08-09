@@ -20,7 +20,7 @@
 |   `check_out`   |      date     |            not null            |
 |   `num_guests`  |    integer    |            not null            |
 |    `user_id`    |    integer    | not null, indexed, foreign key |
-|    `spot_id`    |    integer    | not null, indexed, foreign key |
+|    `room_id`    |    integer    | not null, indexed, foreign key |
 |   `created_at`  |    datetime   |            not null            |
 |   `updated_at`  |    datetime   |            not null            |
 
