@@ -1,12 +1,14 @@
+The following routes, defined in ``App``, will render components between ``NavBar`` and ``Footer``.
+
 * ``/``
   * ``Root``
 * ``/login``
   * ``SessionForm``
 * ``/signup``
   * ``SessionForm``
-* ``/browse``
-  * ``BnBIndex``
-    * ``BnBIndexItem``
+* ``/rooms``
+  * ``RoomIndex``
+    * ``RoomIndexItem``
 * ``/users/:userId``
   * ``ProfileComponent``
     * ``PastReservationIndex``
@@ -16,3 +18,8 @@
   * ``ReservationComponent``
 * ``/reservations/:reservationId/edit``
   * ``ReservationForm``
+* ``/search``
+  * ``SearchMain``
+    * ``SearchRooms``
+      * ``SearchRoomsItem``
+    * ``Map``
