@@ -26,4 +26,4 @@ Enjoybnb, an Airbnb clone, is an online marketplace that allows users to rent ro
 * Users can delete their reviews when logged in
 * Users can view other customers' reviews on room's show page
 
-## 7. Dashboard and Profile (08/26/2022, 1 day)
+## 7. Dashboard, Profile and README (08/26/2022, 1 day)
