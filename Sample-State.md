@@ -34,7 +34,7 @@
                 id: 2,
                 long: 116.983330,
                 lat: 36.666668,
-                description: 'comfortable as home'
+                description: 'comfortable as home',
                 maxGuests: 4,
                 numBedrooms: 2,
                 numBathrooms: 2,
