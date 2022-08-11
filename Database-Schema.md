@@ -12,6 +12,8 @@
 |    `created_at`   |    datetime   |          not null         |
 |    `updated_at`   |    datetime   |          not null         |
 
+* index on ``username``, ``email``, ``session_token``, unique: true
+
 ## **`reservations`**
 | **column name** | **data type** |           **details**          |
 |:---------------:|:-------------:|:------------------------------:|
@@ -24,6 +26,9 @@
 |   `created_at`  |    datetime   |            not null            |
 |   `updated_at`  |    datetime   |            not null            |
 
+* index on ``user_id``, ``room_id``, foreign key
+* ``user_id`` references ``users`` table
+* ``room_id`` references ``rooms`` table
 
 ## **`rooms`**
 | **column name** | **data type** |           **details**          |
@@ -42,6 +47,8 @@
 |   `created_at`  |    datetime   |            not null            |
 |   `updated_at`  |    datetime   |            not null            |
 
+* index on ``owner_id``, foreign key
+* ``owner_id`` references ``users`` table
 
 ## **`reviews`**
 | **column name** | **data type** |           **details**          |
@@ -54,5 +61,6 @@
 |   `created_at`  |    datetime   |            not null            |
 |   `updated_at`  |    datetime   |            not null            |
 
-
-
+* index on ``author_id``, ``room_id``, foreign key
+* ``author_id`` references ``users`` table
+* ``room_id`` references ``rooms`` table
